@@ -111,11 +111,11 @@ h1, h2, h3, h4, h5, h6 {
   height: 50px;
   width: auto;
 }
-/* White version for transparent header */
-.header-logo .logo-white { display: block; }
+/* White version for transparent header (invert the color logo) */
+.header-logo .logo-white { display: block; filter: brightness(0) invert(1); }
 .header-logo .logo-color { display: none; }
 .site-header.scrolled .header-logo .logo-white { display: none; }
-.site-header.scrolled .header-logo .logo-color { display: block; }
+.site-header.scrolled .header-logo .logo-color { display: block; filter: none; }
 
 /* Nav */
 .main-nav {
