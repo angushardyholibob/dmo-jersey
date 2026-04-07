@@ -5,101 +5,134 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Visit Jersey: UK Breaks &amp; Holidays | Jersey, Channel Islands</title>
   <meta name="description" content="Visit Jersey. The island break. An island shaped by the sea where some of the most astonishing tides in the world circle the coast and feed the land.">
-  <meta name="keywords" content="Jersey, Channel Islands, holidays, UK breaks, island break, visit jersey, things to do in jersey">
-  <meta name="robots" content="index, follow">
+  <meta name="robots" content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large">
   <link rel="canonical" href="https://www.jersey.com/">
 
+  <!-- Hreflang -->
+  <link rel="alternate" href="https://www.jersey.com/" hreflang="en">
+  <link rel="alternate" href="https://www.jersey.com/de/" hreflang="de">
+  <link rel="alternate" href="https://www.jersey.com/fr/" hreflang="fr">
+  <link rel="alternate" href="https://www.jersey.com/nl/" hreflang="nl">
+
   <!-- Open Graph -->
+  <meta property="og:locale" content="en_GB">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Visit Jersey: UK Breaks &amp; Holidays | Jersey, Channel Islands">
   <meta property="og:description" content="Visit Jersey. The island break. An island shaped by the sea where some of the most astonishing tides in the world circle the coast and feed the land.">
   <meta property="og:url" content="https://www.jersey.com/">
   <meta property="og:site_name" content="Visit Jersey">
-  <meta property="og:image" content="https://cdn.jersey.com/images/w_1200,h_630,c_scale/f_auto,q_auto/v1725874351/Consumer/DJI_20240718173826_0391_D/DJI_20240718173826_0391_D.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:locale" content="en_GB">
+  <meta property="og:image" content="https://cdn.jersey.com/images/w_1024,h_575,c_scale/f_auto,q_auto/v1725874351/Consumer/DJI_20240718173826_0391_D/DJI_20240718173826_0391_D-1024x575.jpg">
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="575">
+  <meta property="og:image:alt" content="Jersey">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Visit Jersey: UK Breaks &amp; Holidays | Jersey, Channel Islands">
   <meta name="twitter:description" content="Visit Jersey. The island break. An island shaped by the sea where some of the most astonishing tides in the world circle the coast and feed the land.">
-  <meta name="twitter:image" content="https://cdn.jersey.com/images/w_1200,h_630,c_scale/f_auto,q_auto/v1725874351/Consumer/DJI_20240718173826_0391_D/DJI_20240718173826_0391_D.jpg">
-  <meta name="twitter:site" content="@JerseyCI">
+  <meta name="twitter:site" content="@VisitJerseyCI">
+  <meta name="twitter:image" content="https://cdn.jersey.com/images/w_1024,h_575,c_scale/f_auto,q_auto/v1725874351/Consumer/DJI_20240718173826_0391_D/DJI_20240718173826_0391_D-1024x575.jpg">
 
   <!-- Schema.org JSON-LD -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "TouristDestination",
-    "name": "Jersey, Channel Islands",
-    "description": "An island shaped by the sea where some of the most astonishing tides in the world circle the coast and feed the land.",
-    "url": "https://www.jersey.com/",
-    "image": "https://cdn.jersey.com/images/w_1200,h_630,c_scale/f_auto,q_auto/v1725874351/Consumer/DJI_20240718173826_0391_D/DJI_20240718173826_0391_D.jpg",
-    "touristType": ["Beach", "Culture", "Adventure", "Food & Drink"],
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": 49.2144,
-      "longitude": -2.1312
-    },
-    "containedInPlace": {
-      "@type": "Country",
-      "name": "Jersey"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "Visit Jersey",
-      "url": "https://www.jersey.com/",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.jersey.com/logo.png"
+    "@graph": [
+      {
+        "@type": ["Organization"],
+        "@id": "https://www.jersey.com/#organization",
+        "name": "Visit Jersey",
+        "url": "https://www.jersey.com/",
+        "sameAs": [
+          "https://www.facebook.com/VisitJersey",
+          "https://twitter.com/VisitJerseyCI",
+          "https://www.instagram.com/jerseyci/"
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.jersey.com/wp-content/uploads/2021/11/visit-jersey-social-logo.jpg"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.jersey.com/#website",
+        "url": "https://www.jersey.com",
+        "name": "Visit Jersey",
+        "publisher": {"@id": "https://www.jersey.com/#organization"},
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://www.jersey.com/?s={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://www.jersey.com/#webpage",
+        "url": "https://www.jersey.com/",
+        "name": "Visit Jersey: UK Breaks & Holidays | Jersey, Channel Islands",
+        "isPartOf": {"@id": "https://www.jersey.com/#website"},
+        "about": {"@id": "https://www.jersey.com/#organization"},
+        "description": "Visit Jersey. The island break. An island shaped by the sea where some of the most astonishing tides in the world circle the coast and feed the land."
       }
-    }
+    ]
   }
   </script>
 
   <!-- Google Tag Manager -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+  </script>
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
   new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
   j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
   })(window,document,'script','dataLayer','GTM-W5H67H6');</script>
-  <!-- End Google Tag Manager -->
 
   <!-- Preload hero image -->
   <link rel="preload" as="image" href="https://cdn.jersey.com/images/w_1920,h_1080,c_scale/f_auto,q_auto/v1725874351/Consumer/DJI_20240718173826_0391_D/DJI_20240718173826_0391_D.jpg">
 
   <link rel="stylesheet" href="/css/style.css">
 
-  <!-- Favicon placeholder -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏝</text></svg>">
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" sizes="32x32" href="https://www.jersey.com/wp-content/themes/visitjersey/dist/img/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="https://www.jersey.com/wp-content/themes/visitjersey/dist/img/favicon/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="https://www.jersey.com/wp-content/themes/visitjersey/dist/img/favicon/apple-touch-icon.png">
+  <meta name="theme-color" content="#8b2d6b">
+
+  <meta name="google-site-verification" content="94xO6BsNn6q6SXCQHY3afZNNeHgoXth81qNmEaQGLZE">
 </head>
 <body>
 
   <!-- Google Tag Manager (noscript) -->
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W5H67H6"
   height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-  <!-- End Google Tag Manager (noscript) -->
 
-  <!-- ============================
-       HEADER / NAVIGATION
-       ============================ -->
+  <!-- ========================
+       HEADER
+       ======================== -->
   <header class="site-header" id="siteHeader">
     <div class="container">
-      <a href="/" class="logo">
-        <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M18 0C8.06 0 0 8.06 0 18s8.06 18 18 18 18-8.06 18-18S27.94 0 18 0zm0 33C9.72 33 3 26.28 3 18S9.72 3 18 3s15 6.72 15 15-6.72 15-15 15zm-2-24h4v12h-4V9zm0 16h4v4h-4v-4z" fill="white"/>
-        </svg>
-        Visit Jersey
+      <a href="/" class="header-logo">
+        <img src="/img/jersey-logo-white.svg" alt="Jersey" class="logo-white">
+        <img src="/img/jersey-logo-color.svg" alt="Jersey" class="logo-color">
       </a>
 
       <nav class="main-nav" id="mainNav">
         <a href="#experiences">Bergerac</a>
         <a href="#things-to-do">Jersey Tidal Trail</a>
-        <a href="#plan-trip">Plan Your Trip</a>
-        <a href="#things-to-do">Things to Do</a>
+        <a href="#plan-trip">Plan your trip</a>
+        <a href="#things-to-do">Things to do</a>
         <a href="#why-jersey">Inspiration</a>
       </nav>
+
+      <div class="header-actions">
+        <button class="header-search-btn" aria-label="Search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+      </div>
 
       <button class="hamburger" id="hamburgerBtn" aria-label="Open menu">
         <span></span>
@@ -114,39 +147,49 @@
     <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close menu">&times;</button>
     <a href="#experiences" onclick="closeMobileNav()">Bergerac</a>
     <a href="#things-to-do" onclick="closeMobileNav()">Jersey Tidal Trail</a>
-    <a href="#plan-trip" onclick="closeMobileNav()">Plan Your Trip</a>
-    <a href="#things-to-do" onclick="closeMobileNav()">Things to Do</a>
+    <a href="#plan-trip" onclick="closeMobileNav()">Plan your trip</a>
+    <a href="#things-to-do" onclick="closeMobileNav()">Things to do</a>
     <a href="#why-jersey" onclick="closeMobileNav()">Inspiration</a>
   </div>
 
-  <!-- ============================
-       HERO SECTION
-       ============================ -->
+  <!-- ========================
+       HERO
+       ======================== -->
   <section class="hero" id="hero">
     <div class="hero-bg" style="background-image: url('https://cdn.jersey.com/images/w_1920,h_1080,c_scale/f_auto,q_auto/v1725874351/Consumer/DJI_20240718173826_0391_D/DJI_20240718173826_0391_D.jpg');"></div>
     <div class="hero-content">
-      <h1>The Island Break</h1>
+      <h1>The Island Break.</h1>
       <p>An island shaped by the sea where some of the most astonishing tides in the world circle the coast and feed the land.</p>
-      <a href="#plan-trip" class="btn btn-primary">Plan Your Trip</a>
+      <a href="#plan-trip" class="btn btn-white">Plan your trip</a>
     </div>
     <div class="hero-scroll">
-      <a href="#experiences">
-        <span>Discover</span>
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <a href="#intro">
+        <span>Scroll</span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <polyline points="6 9 12 15 18 9"></polyline>
         </svg>
       </a>
     </div>
   </section>
 
-  <!-- ============================
+  <!-- ========================
+       INTRO BANNER
+       ======================== -->
+  <section class="intro-banner" id="intro">
+    <div class="container">
+      <h2>Welcome to Jersey</h2>
+      <p>Just an hour from the UK, Jersey is a unique island escape with golden beaches, incredible food, dramatic landscapes and a fascinating 250,000-year story.</p>
+    </div>
+  </section>
+
+  <!-- ========================
        DISCOVER EXPERIENCES (Holibob Embed)
-       ============================ -->
+       ======================== -->
   <section class="experiences-section" id="experiences">
     <div class="container">
       <div class="section-header animate-on-scroll">
         <h2>Discover Experiences</h2>
-        <p>Browse and book unforgettable things to do across Jersey, from coasteering to castle tours.</p>
+        <p>Browse and book unforgettable things to do across Jersey.</p>
         <div class="accent-line"></div>
       </div>
 
@@ -163,14 +206,85 @@
     </div>
   </section>
 
-  <!-- ============================
+  <!-- ========================
+       THINGS TO DO
+       ======================== -->
+  <section class="things-section" id="things-to-do">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <h2>Things to do</h2>
+        <p>From windswept cliff walks to world-class seafood, there's something for everyone.</p>
+        <div class="accent-line"></div>
+      </div>
+
+      <div class="cards-grid">
+        <div class="card animate-on-scroll">
+          <div class="card-image">
+            <img src="https://cdn.jersey.com/images/w_800,h_600,c_scale/f_auto,q_auto/v1694427989/Consumer/North-coast-path-in-Autumn_Visit-Jersey/North-coast-path-in-Autumn_Visit-Jersey.jpg"
+                 alt="Walking along Jersey's north coast cliff path" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Walking &amp; Hiking</h3>
+            <p>Explore Jersey's spectacular coastline on foot, from rugged north coast cliffs to peaceful woodland trails.</p>
+            <a href="#experiences" class="card-link">Explore
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="card animate-on-scroll">
+          <div class="card-image">
+            <img src="https://cdn.jersey.com/images/w_800,h_600,c_scale/f_auto,q_auto/v1725874351/Consumer/DJI_20240718173826_0391_D/DJI_20240718173826_0391_D.jpg"
+                 alt="Aerial view of Jersey's turquoise waters and sandy beach" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Beaches &amp; Watersports</h3>
+            <p>With 30 miles of coastline, Jersey boasts some of Europe's finest beaches. Surf, kayak, or simply relax.</p>
+            <a href="#experiences" class="card-link">Explore
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="card animate-on-scroll">
+          <div class="card-image">
+            <img src="https://cdn.jersey.com/images/w_800,h_600,c_scale/f_auto,q_auto/v1694427906/Consumer/Sams-seafood-platter_Visit-Jersey/Sams-seafood-platter_Visit-Jersey.jpg"
+                 alt="Fresh Jersey seafood platter" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Food &amp; Drink</h3>
+            <p>Taste Jersey's incredible food scene &mdash; freshly caught seafood, Jersey Royals, and award-winning restaurants.</p>
+            <a href="#experiences" class="card-link">Explore
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="card animate-on-scroll">
+          <div class="card-image">
+            <img src="https://cdn.jersey.com/images/w_800,h_600,c_scale/f_auto,q_auto/v1694427838/Consumer/Mont-Orgueil-Castle_Visit-Jersey/Mont-Orgueil-Castle_Visit-Jersey.jpg"
+                 alt="Mont Orgueil Castle overlooking Gorey Harbour" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>History &amp; Heritage</h3>
+            <p>Medieval castles, wartime tunnels, and stories spanning thousands of years of island history.</p>
+            <a href="#experiences" class="card-link">Explore
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================
        WHY JERSEY
-       ============================ -->
-  <section class="why-jersey" id="why-jersey">
+       ======================== -->
+  <section class="why-section" id="why-jersey">
     <div class="container">
       <div class="section-header animate-on-scroll">
         <h2>Why Jersey?</h2>
-        <p>A world apart, yet so close to home. Discover what makes Jersey truly special.</p>
+        <p>A world apart, yet so close to home.</p>
         <div class="accent-line"></div>
       </div>
 
@@ -184,7 +298,7 @@
             </svg>
           </div>
           <h3>9x5 Miles of Paradise</h3>
-          <p>A compact island packed with stunning landscapes, golden beaches, dramatic cliffs, and hidden coves waiting to be explored.</p>
+          <p>A compact island packed with stunning landscapes, golden beaches, dramatic cliffs and hidden coves waiting to be explored.</p>
         </div>
 
         <div class="feature-card animate-on-scroll">
@@ -224,80 +338,13 @@
     </div>
   </section>
 
-  <!-- ============================
-       THINGS TO DO
-       ============================ -->
-  <section class="things-to-do" id="things-to-do">
-    <div class="container">
-      <div class="section-header animate-on-scroll">
-        <h2>Things to Do</h2>
-        <p>From windswept cliff walks to world-class seafood, Jersey has something for everyone.</p>
-        <div class="accent-line"></div>
-      </div>
-
-      <div class="cards-grid">
-        <div class="card animate-on-scroll">
-          <div class="card-image">
-            <img src="https://cdn.jersey.com/images/w_800,h_600,c_scale/f_auto,q_auto/v1694427989/Consumer/North-coast-path-in-Autumn_Visit-Jersey/North-coast-path-in-Autumn_Visit-Jersey.jpg"
-                 alt="Walking along Jersey's dramatic north coast cliff path"
-                 loading="lazy">
-          </div>
-          <div class="card-body">
-            <h3>Walking &amp; Hiking</h3>
-            <p>Explore Jersey's spectacular coastline and countryside on foot, from the rugged north coast cliffs to peaceful woodland trails.</p>
-            <a href="#experiences" class="card-link">Explore <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
-          </div>
-        </div>
-
-        <div class="card animate-on-scroll">
-          <div class="card-image">
-            <img src="https://cdn.jersey.com/images/w_800,h_600,c_scale/f_auto,q_auto/v1725874351/Consumer/DJI_20240718173826_0391_D/DJI_20240718173826_0391_D.jpg"
-                 alt="Aerial view of Jersey's crystal-clear turquoise waters and sandy beach"
-                 loading="lazy">
-          </div>
-          <div class="card-body">
-            <h3>Beaches &amp; Watersports</h3>
-            <p>With 30 miles of coastline, Jersey boasts some of the finest beaches in Europe. Surf, kayak, paddle board, or simply relax.</p>
-            <a href="#experiences" class="card-link">Explore <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
-          </div>
-        </div>
-
-        <div class="card animate-on-scroll">
-          <div class="card-image">
-            <img src="https://cdn.jersey.com/images/w_800,h_600,c_scale/f_auto,q_auto/v1694427906/Consumer/Sams-seafood-platter_Visit-Jersey/Sams-seafood-platter_Visit-Jersey.jpg"
-                 alt="Fresh Jersey seafood platter with local shellfish"
-                 loading="lazy">
-          </div>
-          <div class="card-body">
-            <h3>Food &amp; Drink</h3>
-            <p>Taste Jersey's incredible food scene, from freshly caught seafood and Jersey Royal potatoes to award-winning restaurants and local cider.</p>
-            <a href="#experiences" class="card-link">Explore <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
-          </div>
-        </div>
-
-        <div class="card animate-on-scroll">
-          <div class="card-image">
-            <img src="https://cdn.jersey.com/images/w_800,h_600,c_scale/f_auto,q_auto/v1694427838/Consumer/Mont-Orgueil-Castle_Visit-Jersey/Mont-Orgueil-Castle_Visit-Jersey.jpg"
-                 alt="Mont Orgueil Castle overlooking Gorey Harbour at sunset"
-                 loading="lazy">
-          </div>
-          <div class="card-body">
-            <h3>History &amp; Heritage</h3>
-            <p>Step back in time at medieval castles, explore wartime tunnels, and uncover stories spanning thousands of years of island history.</p>
-            <a href="#experiences" class="card-link">Explore <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================
+  <!-- ========================
        PLAN YOUR TRIP
-       ============================ -->
-  <section class="plan-trip" id="plan-trip">
+       ======================== -->
+  <section class="plan-section" id="plan-trip">
     <div class="container">
       <div class="section-header animate-on-scroll">
-        <h2>Plan Your Trip</h2>
+        <h2>Plan your trip</h2>
         <p>Everything you need to know to plan your perfect Jersey getaway.</p>
         <div class="accent-line"></div>
       </div>
@@ -308,8 +355,10 @@
             <path d="M17.8 19.2L16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"></path>
           </svg>
           <h3>Getting Here</h3>
-          <p>Jersey is just a short flight from most UK airports (under 1 hour) or a scenic ferry ride from Poole, Portsmouth, or St Malo. With year-round connections, getting to Jersey couldn't be easier.</p>
-          <a href="#" class="card-link">Find flights &amp; ferries <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+          <p>Jersey is just a short flight from most UK airports or a scenic ferry ride from Poole, Portsmouth or St Malo. With year-round connections, getting here couldn't be easier.</p>
+          <a href="https://www.jersey.com/plan-your-trip/getting-here/" class="card-link">Find flights &amp; ferries
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
         </div>
 
         <div class="trip-card animate-on-scroll">
@@ -320,8 +369,10 @@
             <line x1="3" y1="10" x2="21" y2="10"></line>
           </svg>
           <h3>Best Time to Visit</h3>
-          <p>Jersey is beautiful year-round. Summer (June-September) brings warm days perfect for beaches. Spring wildflowers and autumn colours offer quieter magic. Winter has its own dramatic coastal charm.</p>
-          <a href="#" class="card-link">Seasonal guide <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+          <p>Jersey is beautiful year-round. Summer brings warm days perfect for beaches. Spring wildflowers and autumn colours offer quieter magic.</p>
+          <a href="https://www.jersey.com/plan-your-trip/" class="card-link">Seasonal guide
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
         </div>
 
         <div class="trip-card animate-on-scroll">
@@ -330,52 +381,47 @@
             <polyline points="9 22 9 12 15 12 15 22"></polyline>
           </svg>
           <h3>Where to Stay</h3>
-          <p>From luxury beachfront hotels and charming countryside B&amp;Bs to self-catering cottages and glamping sites, Jersey offers accommodation for every style and budget.</p>
-          <a href="#" class="card-link">Browse accommodation <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+          <p>From luxury beachfront hotels and charming B&amp;Bs to self-catering cottages and glamping, Jersey offers accommodation for every style.</p>
+          <a href="https://www.jersey.com/plan-your-trip/where-to-stay/" class="card-link">Browse accommodation
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ============================
+  <!-- ========================
        CTA BANNER
-       ============================ -->
+       ======================== -->
   <section class="cta-banner">
     <div class="container animate-on-scroll">
-      <h2>Start Planning Your Island Break</h2>
-      <p>Jersey is closer than you think. Discover an island of extraordinary tides, stunning landscapes, and unforgettable experiences.</p>
-      <a href="#experiences" class="btn btn-outline">Explore Experiences</a>
+      <h2>Start planning your island break</h2>
+      <p>Jersey is closer than you think. Discover an island of extraordinary tides, stunning landscapes and unforgettable experiences.</p>
+      <a href="#experiences" class="btn btn-outline-white">Explore experiences</a>
     </div>
   </section>
 
-  <!-- ============================
+  <!-- ========================
        FOOTER
-       ============================ -->
+       ======================== -->
   <footer class="site-footer">
     <div class="container">
       <div class="footer-top">
         <div class="footer-brand">
-          <div class="logo">
-            <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" width="28" height="28">
-              <path d="M18 0C8.06 0 0 8.06 0 18s8.06 18 18 18 18-8.06 18-18S27.94 0 18 0zm0 33C9.72 33 3 26.28 3 18S9.72 3 18 3s15 6.72 15 15-6.72 15-15 15zm-2-24h4v12h-4V9zm0 16h4v4h-4v-4z" fill="white"/>
-            </svg>
-            Visit Jersey
+          <div class="footer-logo">
+            <img src="/img/jersey-logo-color.svg" alt="Jersey">
           </div>
           <p>The official tourism board for the island of Jersey, Channel Islands. Inspiring visitors to discover our beautiful island.</p>
           <div class="social-links">
-            <!-- Facebook -->
-            <a href="https://www.facebook.com/JerseyCI" aria-label="Facebook" target="_blank" rel="noopener">
+            <a href="https://www.facebook.com/VisitJersey" aria-label="Facebook" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
             </a>
-            <!-- X / Twitter -->
-            <a href="https://twitter.com/JerseyCI" aria-label="X / Twitter" target="_blank" rel="noopener">
+            <a href="https://twitter.com/VisitJerseyCI" aria-label="X / Twitter" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
             </a>
-            <!-- Instagram -->
             <a href="https://www.instagram.com/jerseyci/" aria-label="Instagram" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
             </a>
-            <!-- YouTube -->
             <a href="https://www.youtube.com/visitjersey" aria-label="YouTube" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
             </a>
@@ -385,33 +431,32 @@
         <div class="footer-col">
           <h4>Explore</h4>
           <ul>
-            <li><a href="#things-to-do">Things to Do</a></li>
+            <li><a href="#things-to-do">Things to do</a></li>
             <li><a href="#experiences">Experiences</a></li>
-            <li><a href="#">Events</a></li>
-            <li><a href="#">Beaches</a></li>
-            <li><a href="#">Walking Trails</a></li>
+            <li><a href="https://www.jersey.com/whats-on/">Events</a></li>
+            <li><a href="https://www.jersey.com/things-to-do/beaches/">Beaches</a></li>
+            <li><a href="https://www.jersey.com/things-to-do/walking/">Walking trails</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
           <h4>Plan</h4>
           <ul>
-            <li><a href="#plan-trip">Getting Here</a></li>
-            <li><a href="#">Where to Stay</a></li>
-            <li><a href="#">Getting Around</a></li>
-            <li><a href="#">Travel Info</a></li>
-            <li><a href="#">Maps</a></li>
+            <li><a href="https://www.jersey.com/plan-your-trip/getting-here/">Getting here</a></li>
+            <li><a href="https://www.jersey.com/plan-your-trip/where-to-stay/">Where to stay</a></li>
+            <li><a href="https://www.jersey.com/plan-your-trip/getting-around/">Getting around</a></li>
+            <li><a href="https://www.jersey.com/plan-your-trip/">Travel info</a></li>
+            <li><a href="https://www.jersey.com/plan-your-trip/maps/">Maps</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
           <h4>About</h4>
           <ul>
-            <li><a href="#">About Jersey</a></li>
-            <li><a href="#">Contact Us</a></li>
-            <li><a href="#">Press &amp; Media</a></li>
-            <li><a href="#">Trade</a></li>
-            <li><a href="#">Careers</a></li>
+            <li><a href="https://www.jersey.com/about-jersey/">About Jersey</a></li>
+            <li><a href="https://www.jersey.com/contact/">Contact us</a></li>
+            <li><a href="https://www.jersey.com/press-and-media/">Press &amp; media</a></li>
+            <li><a href="https://www.jersey.com/trade/">Trade</a></li>
           </ul>
         </div>
       </div>
@@ -419,53 +464,40 @@
       <div class="footer-bottom">
         <p>&copy; 2026 Visit Jersey. All rights reserved. Jersey, Channel Islands.</p>
         <div>
-          <a href="#">Privacy Policy</a> &nbsp;|&nbsp;
-          <a href="#">Cookie Policy</a> &nbsp;|&nbsp;
-          <a href="#">Terms of Use</a> &nbsp;|&nbsp;
-          <a href="#">Accessibility</a>
+          <a href="https://www.jersey.com/privacy-policy/">Privacy policy</a> &nbsp;|&nbsp;
+          <a href="https://www.jersey.com/cookie-policy/">Cookie policy</a> &nbsp;|&nbsp;
+          <a href="https://www.jersey.com/terms-of-use/">Terms of use</a> &nbsp;|&nbsp;
+          <a href="https://www.jersey.com/accessibility/">Accessibility</a>
         </div>
       </div>
     </div>
   </footer>
 
-  <!-- ============================
+  <!-- ========================
        SCRIPTS
-       ============================ -->
+       ======================== -->
   <script>
-    // --- Sticky header background on scroll ---
+    // Sticky header
     const header = document.getElementById('siteHeader');
     window.addEventListener('scroll', () => {
-      if (window.scrollY > 60) {
-        header.classList.add('scrolled');
-      } else {
-        header.classList.remove('scrolled');
-      }
+      header.classList.toggle('scrolled', window.scrollY > 60);
     });
 
-    // --- Mobile navigation ---
+    // Mobile nav
     const hamburgerBtn = document.getElementById('hamburgerBtn');
     const mobileNav = document.getElementById('mobileNav');
     const mobileNavClose = document.getElementById('mobileNavClose');
-
     hamburgerBtn.addEventListener('click', () => {
       mobileNav.classList.add('open');
       document.body.style.overflow = 'hidden';
     });
-
     function closeMobileNav() {
       mobileNav.classList.remove('open');
       document.body.style.overflow = '';
     }
-
     mobileNavClose.addEventListener('click', closeMobileNav);
 
-    // --- Scroll animations (Intersection Observer) ---
-    const observerOptions = {
-      root: null,
-      rootMargin: '0px 0px -60px 0px',
-      threshold: 0.1
-    };
-
+    // Scroll animations
     const observer = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
@@ -473,11 +505,9 @@
           observer.unobserve(entry.target);
         }
       });
-    }, observerOptions);
+    }, { rootMargin: '0px 0px -50px 0px', threshold: 0.1 });
 
-    document.querySelectorAll('.animate-on-scroll').forEach((el) => {
-      observer.observe(el);
-    });
+    document.querySelectorAll('.animate-on-scroll').forEach((el) => observer.observe(el));
   </script>
 
 </body>
